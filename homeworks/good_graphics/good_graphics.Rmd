@@ -1,11 +1,8 @@
 ---
 title: "Critical Analysis and Improvement of Graphical Representations"
 output:
-  html_document:
-    toc: true
-    number_sections: true
-  pdf_document:
-    toc: true
+  md_document:
+    variant: gfm
 ---
 
 ```{r setup, include=FALSE}
@@ -22,6 +19,7 @@ knitr::opts_chunk$set(
   message = FALSE,
   fig.path = "figures/"
 )
+
 ```
 
 # Banana Exports by Country (1994–2005)
